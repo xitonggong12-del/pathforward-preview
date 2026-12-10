@@ -8,3 +8,5 @@ Free, reliable study-abroad guidance for students in China and Vietnam, in Engli
 - The old address `/pastel/` redirects to the website and keeps the language.
 
 This repository holds the built site that GitHub Pages serves. It is generated with Astro + Starlight; don't edit the HTML here by hand.
+
+https://xitonggong12-del.github.io/pathforward-preview/zh/
